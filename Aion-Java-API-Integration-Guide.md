@@ -21,9 +21,9 @@ You can integrate the API into your project in two steps:
 
 ## **Using the API**
 
-For more information please read check the API [javadoc](https://github.com/gonuco/aionqa/blob/master/doc/AionAPI_JavaDoc.tar.gz).
+For more information please read check the API [javadoc](https://github.com/aionnetwork/aion_api/tree/master/doc).
 
-You can also learn from the demo code that follows. Here, we provided two demo applications for the developer to understand the mechanics of using the library. The source code used in these demonstrations is available [here](https://github.com/gonuco/aionqa/tree/master/api/demo).
+You can also learn from the demo code that follows. Here, we provided two demo applications for the developer to understand the mechanics of using the library. The source code used in these demonstrations is available [here](https://github.com/aionnetwork/aion_api/tree/master/demo).
 
 
 ### Demo 1. 
