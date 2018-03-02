@@ -30,7 +30,7 @@ You can also learn from the demo code that follows. Here, we provided two demo a
 
 Execute the demo API in a terminal:
 ```bash
-java -jar aionAPI.jar -h
+java -jar libAionApi.jar -h
 ```
 
 The ***-h*** will show how you can run the demo including deploying the HelloWorld contract and the simple token contract.
@@ -49,14 +49,14 @@ The ***-h*** will show how you can run the demo including deploying the HelloWor
 The arguments are given using the format `[OPTION] [NUM|STRING]`, where either long or short option can be used.
 For example, to get the block number from your kernel running on the local machine at port 8547, run
 ```
-java -jar aionAPI.jar -t 1 -l tcp://localhost:8547
+java -jar libAionApi.jar -t 1 -l tcp://localhost:8547
 ```
 
 ### Demo 2. 
 
 Execute the erc20 token demo through the terminal
 ```bash
-java -cp aionAPI-v0.1.0-2018-02-05.jar org.aion.api.tools.Erc20Demo
+java -cp libAionApi-v0.1.0-2018-02-05.jar org.aion.api.tools.Erc20Demo
 ```
 This demo is an interactive application following the [ERC20 Token Standard](https://theethereum.wiki/w/index.php/ERC20_Token_Standard). The user can input the function and the function argument to execute the token transactions. The following block is how the demo looks like:
 
