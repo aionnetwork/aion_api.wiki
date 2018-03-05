@@ -1,7 +1,7 @@
 # Welcome to the aion_api wiki!
 This wiki is a guide to using the Aion api.
 
-Firstly, please see the wiki [api build intruction](https://github.com/aionnetwork/aion_api/wiki/api-build-intruction) to know how to get your hands on aion api build.
+Firstly, please see the wiki [Api Build Guild](https://github.com/aionnetwork/aion_api/wiki/Api-Build-Guild) to know how to get your hands on aion api build.
 
 Secondly,the wiki [Aion Java API Integration Guide](https://github.com/aionnetwork/aion_api/wiki/Aion-Java-API-Integration-Guide) teach the java developer how to use the api integrate into their project to connect to the Aion network.
 
