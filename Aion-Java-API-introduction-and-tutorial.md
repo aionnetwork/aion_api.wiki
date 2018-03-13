@@ -9,7 +9,7 @@ In the message packaging layer, we use the Google Protocol Buffer for serializin
 ## Supported Environments 
 
  - Ubuntu 16.04 64bit
- - JDK/JRE 1.8
+ - JDK/JRE 9 (if you want to develop under the JDK/JRE8, please switch the branch to the Java8 )
 
 ## API Overview
 ### Error Handling Model
