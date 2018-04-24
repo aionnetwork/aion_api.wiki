@@ -8,7 +8,7 @@ There are two methods to integrate the Aion JavaAPI with the [Aion kernel](https
 
 Before you attempt to integrate the Aion Java API to your application please check your environment:
  - Ubuntu 16.04 64bit 
- - JDK/JRE 9 (if you want to develop under the JDK/JRE8, please use the branch java8 )
+ - JDK/JRE 9 or later version (if you want to develop under the JDK/JRE8, please use the branch java8 )
 
 
 ## **How to integrate the API**
