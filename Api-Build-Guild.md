@@ -27,7 +27,7 @@ ant
 (From v0.1.14)
 ```
 ./gradlew clean
-or 
+and 
 ./gradlew build
 ```
 
